@@ -373,7 +373,7 @@ plt.show()
 ```
 
 ## Sample Output
-<img width="650" height="568" alt="image" src="https://github.com/user-attachments/assets/80c5a819-ff38-4372-8506-7911571d1251" />
+<img width="467" height="415" alt="image" src="https://github.com/user-attachments/assets/9b19980e-fd08-40e3-98bc-8712b12f6e4d" />
 
 
 [Back to Index](#index)
@@ -408,7 +408,8 @@ print("Execution time:", end - start, "seconds")
 ```
 
 ## Sample Output
-<img width="404" height="48" alt="image" src="https://github.com/user-attachments/assets/f03c0542-f725-49ab-af38-e11fd8d84a90" />
+<img width="327" height="56" alt="image" src="https://github.com/user-attachments/assets/945d0f69-4859-4e1e-9b21-83f616d2ff56" />
+
 
 [Back to Index](#index)
 
@@ -441,7 +442,7 @@ tracemalloc.stop()
 ```
 
 ## Sample Output
-<img width="293" height="44" alt="image" src="https://github.com/user-attachments/assets/b224d48a-2a22-4a9b-be7a-86164e3d3479" />
+<img width="222" height="40" alt="image" src="https://github.com/user-attachments/assets/6232f3ee-c86c-4710-b904-f6a543da9ff5" />
 
 
 [Back to Index](#index)
@@ -505,7 +506,8 @@ exponential(n)
 ```
 
 ## Sample Output
-<img width="255" height="110" alt="image" src="https://github.com/user-attachments/assets/5064364f-6706-4ba0-bcf1-9b05acfa7905" />
+<img width="311" height="87" alt="image" src="https://github.com/user-attachments/assets/17a864bc-14b4-4b20-a5f7-5956b9e31df9" />
+
 
 
 [Back to Index](#index)
@@ -535,7 +537,8 @@ else:
 ```
 
 ## Sample Output
-<img width="448" height="68" alt="image" src="https://github.com/user-attachments/assets/ddaf9442-0294-4c59-850c-198bccc1b3ab" />
+<img width="362" height="51" alt="image" src="https://github.com/user-attachments/assets/d6bc3899-3114-4f64-aab9-80329d6c5798" />
+
 
 
 [Back to Index](#index)
@@ -574,7 +577,8 @@ else:
 ```
 
 ## Sample Output
-<img width="472" height="71" alt="image" src="https://github.com/user-attachments/assets/e8700bb2-b2ae-4978-a59c-f0ad1f80ef9c" />
+<img width="347" height="50" alt="image" src="https://github.com/user-attachments/assets/86fcadaf-8079-450e-90d2-df13c714245a" />
+
 
 
 [Back to Index](#index)
@@ -603,7 +607,8 @@ print("Largest element:", largest)
 ```
 
 ## Sample Output
-<img width="441" height="47" alt="image" src="https://github.com/user-attachments/assets/08693daa-bd5a-4040-9ad3-eb783ccf9102" />
+<img width="328" height="42" alt="image" src="https://github.com/user-attachments/assets/98663dbe-0966-4fb3-883f-3ed82f2f7003" />
+
 
 
 [Back to Index](#index)
@@ -633,7 +638,8 @@ print("Smallest element:", smallest)
 ```
 
 ## Sample Output
-<img width="507" height="45" alt="image" src="https://github.com/user-attachments/assets/aac82278-3b1e-48c9-974a-0cd5e2902e03" />
+<img width="367" height="35" alt="image" src="https://github.com/user-attachments/assets/1fa14e6b-5069-48de-9eed-7a90a81a1caf" />
+
 
 
 [Back to Index](#index)
@@ -672,7 +678,8 @@ print("Descending order:", desc)
 ```
 
 ## Sample Output
-<img width="516" height="71" alt="image" src="https://github.com/user-attachments/assets/69132e02-7142-4df2-a632-a46a6919de94" />
+<img width="367" height="47" alt="image" src="https://github.com/user-attachments/assets/ebd31384-2b07-453d-8a5d-bf90a0d19414" />
+
 
 
 [Back to Index](#index)
