@@ -342,9 +342,7 @@ while True:
 
 ## Sample Output
 
-<img width="267" height="610" alt="image" src="https://github.com/user-attachments/assets/5c54336a-13ad-48ea-aedf-4ebdd6412f98" />
-
-
+<img width="212" height="442" alt="image" src="https://github.com/user-attachments/assets/68b0a51a-d6f4-4da9-bd0f-e06a42705306" />
 
 [Back to Index](#index)
 
